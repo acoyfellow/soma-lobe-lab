@@ -1,0 +1,64 @@
+{
+  "name": "soma-lobe-lab",
+  "main": "src/worker.mjs",
+  "compatibility_date": "2026-01-01",
+  "limits": {
+    "cpu_ms": 300000
+  },
+  "routes": [
+    {
+      "pattern": "soma-lobe-lab.customer0.dev",
+      "custom_domain": true
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "SHARDS",
+      "bucket_name": "customer0-models"
+    }
+  ],
+  "rules": [
+    {
+      "type": "CompiledWasm",
+      "globs": [
+        "**/*.wasm"
+      ],
+      "fallthrough": false
+    }
+  ],
+  "durable_objects": {
+    "bindings": [
+      { "name": "LFM_TRUNK_0", "class_name": "LfmTrunk0DO" },
+      { "name": "LFM_TRUNK_1", "class_name": "LfmTrunk1DO" },
+      { "name": "LFM_TRUNK_2", "class_name": "LfmTrunk2DO" },
+      { "name": "LFM_TRUNK_3", "class_name": "LfmTrunk3DO" },
+      { "name": "LFM_TRUNK_4", "class_name": "LfmTrunk4DO" },
+      { "name": "LFM_TRUNK_5", "class_name": "LfmTrunk5DO" },
+      { "name": "LFM_TRUNK_6", "class_name": "LfmTrunk6DO" },
+      { "name": "LFM_TRUNK_7", "class_name": "LfmTrunk7DO" },
+      { "name": "LFM_TRUNK_8", "class_name": "LfmTrunk8DO" },
+      { "name": "LFM_TRUNK_9", "class_name": "LfmTrunk9DO" },
+      { "name": "LFM_TRUNK_10", "class_name": "LfmTrunk10DO" },
+      { "name": "LFM_TRUNK_11", "class_name": "LfmTrunk11DO" },
+      { "name": "LFM_TRUNK_12", "class_name": "LfmTrunk12DO" },
+      { "name": "LFM_TRUNK_13", "class_name": "LfmTrunk13DO" },
+      { "name": "LFM_TRUNK_14", "class_name": "LfmTrunk14DO" },
+      { "name": "LFM_TRUNK_15", "class_name": "LfmTrunk15DO" },
+      { "name": "LFM_HEAD_0", "class_name": "LfmHead0DO" },
+      { "name": "LFM_HEAD_1", "class_name": "LfmHead1DO" },
+      { "name": "LFM_COORD", "class_name": "LfmCoordDO" }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "LfmTrunk0DO", "LfmTrunk1DO", "LfmTrunk2DO", "LfmTrunk3DO",
+        "LfmTrunk4DO", "LfmTrunk5DO", "LfmTrunk6DO", "LfmTrunk7DO",
+        "LfmTrunk8DO", "LfmTrunk9DO", "LfmTrunk10DO", "LfmTrunk11DO",
+        "LfmTrunk12DO", "LfmTrunk13DO", "LfmTrunk14DO", "LfmTrunk15DO",
+        "LfmHead0DO", "LfmHead1DO", "LfmCoordDO"
+      ]
+    }
+  ]
+}
