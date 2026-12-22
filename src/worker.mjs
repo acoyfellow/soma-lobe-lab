@@ -8,6 +8,7 @@ export {
 } from "./spine_lfm2.mjs";
 
 import { runDeterministicCheck } from "./verifier.mjs";
+import { renderDemoHtml } from "./ui.mjs";
 
 const NEMO_URL = "https://nemo-lab.customer0.dev";
 
@@ -110,6 +111,12 @@ export default {
     const url = new URL(request.url);
     const colo = request.cf?.colo || "EDGE";
     const coord = env.LFM_COORD.get(env.LFM_COORD.idFromName("coord-0"));
+
+    if (url.pathname === "/" && url.searchParams.get("format") !== "json") {
+      return new Response(renderDemoHtml(colo), {
+        headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-cache" },
+      });
+    }
 
     if (url.pathname === "/" || url.pathname === "/health") {
       return Response.json({

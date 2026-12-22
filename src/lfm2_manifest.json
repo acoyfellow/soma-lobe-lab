@@ -1,0 +1,1432 @@
+{
+  "trunks": {
+    "trunk-0": {
+      "layer": 0,
+      "kind": "shortconv",
+      "has_output_norm": false,
+      "tensors": {
+        "attn_norm.weight": {
+          "off": 0,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "shortconv.in_proj.weight": {
+          "off": 8192,
+          "bytes": 7077888,
+          "type": 12,
+          "dims": [
+            2048,
+            6144
+          ]
+        },
+        "shortconv.conv.weight": {
+          "off": 7086080,
+          "bytes": 24576,
+          "type": 0,
+          "dims": [
+            3,
+            2048
+          ]
+        },
+        "shortconv.out_proj.weight": {
+          "off": 7110656,
+          "bytes": 2359296,
+          "type": 12,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        "ffn_norm.weight": {
+          "off": 9469952,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "ffn_gate.weight": {
+          "off": 9478144,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_up.weight": {
+          "off": 18915328,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_down.weight": {
+          "off": 28352512,
+          "bytes": 13762560,
+          "type": 14,
+          "dims": [
+            8192,
+            2048
+          ]
+        }
+      },
+      "total_bytes": 42115072
+    },
+    "trunk-1": {
+      "layer": 1,
+      "kind": "shortconv",
+      "has_output_norm": false,
+      "tensors": {
+        "attn_norm.weight": {
+          "off": 0,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "shortconv.in_proj.weight": {
+          "off": 8192,
+          "bytes": 7077888,
+          "type": 12,
+          "dims": [
+            2048,
+            6144
+          ]
+        },
+        "shortconv.conv.weight": {
+          "off": 7086080,
+          "bytes": 24576,
+          "type": 0,
+          "dims": [
+            3,
+            2048
+          ]
+        },
+        "shortconv.out_proj.weight": {
+          "off": 7110656,
+          "bytes": 2359296,
+          "type": 12,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        "ffn_norm.weight": {
+          "off": 9469952,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "ffn_gate.weight": {
+          "off": 9478144,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_up.weight": {
+          "off": 18915328,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_down.weight": {
+          "off": 28352512,
+          "bytes": 13762560,
+          "type": 14,
+          "dims": [
+            8192,
+            2048
+          ]
+        }
+      },
+      "total_bytes": 42115072
+    },
+    "trunk-2": {
+      "layer": 2,
+      "kind": "attn",
+      "has_output_norm": false,
+      "tensors": {
+        "attn_norm.weight": {
+          "off": 0,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "attn_q.weight": {
+          "off": 8192,
+          "bytes": 2359296,
+          "type": 12,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        "attn_k.weight": {
+          "off": 2367488,
+          "bytes": 589824,
+          "type": 12,
+          "dims": [
+            2048,
+            512
+          ]
+        },
+        "attn_v.weight": {
+          "off": 2957312,
+          "bytes": 589824,
+          "type": 12,
+          "dims": [
+            2048,
+            512
+          ]
+        },
+        "attn_q_norm.weight": {
+          "off": 3547136,
+          "bytes": 256,
+          "type": 0,
+          "dims": [
+            64
+          ]
+        },
+        "attn_k_norm.weight": {
+          "off": 3547392,
+          "bytes": 256,
+          "type": 0,
+          "dims": [
+            64
+          ]
+        },
+        "attn_output.weight": {
+          "off": 3547648,
+          "bytes": 2359296,
+          "type": 12,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        "ffn_norm.weight": {
+          "off": 5906944,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "ffn_gate.weight": {
+          "off": 5915136,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_up.weight": {
+          "off": 15352320,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_down.weight": {
+          "off": 24789504,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            8192,
+            2048
+          ]
+        }
+      },
+      "total_bytes": 34226688
+    },
+    "trunk-3": {
+      "layer": 3,
+      "kind": "shortconv",
+      "has_output_norm": false,
+      "tensors": {
+        "attn_norm.weight": {
+          "off": 0,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "shortconv.in_proj.weight": {
+          "off": 8192,
+          "bytes": 7077888,
+          "type": 12,
+          "dims": [
+            2048,
+            6144
+          ]
+        },
+        "shortconv.conv.weight": {
+          "off": 7086080,
+          "bytes": 24576,
+          "type": 0,
+          "dims": [
+            3,
+            2048
+          ]
+        },
+        "shortconv.out_proj.weight": {
+          "off": 7110656,
+          "bytes": 2359296,
+          "type": 12,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        "ffn_norm.weight": {
+          "off": 9469952,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "ffn_gate.weight": {
+          "off": 9478144,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_up.weight": {
+          "off": 18915328,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_down.weight": {
+          "off": 28352512,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            8192,
+            2048
+          ]
+        }
+      },
+      "total_bytes": 37789696
+    },
+    "trunk-4": {
+      "layer": 4,
+      "kind": "shortconv",
+      "has_output_norm": false,
+      "tensors": {
+        "attn_norm.weight": {
+          "off": 0,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "shortconv.in_proj.weight": {
+          "off": 8192,
+          "bytes": 7077888,
+          "type": 12,
+          "dims": [
+            2048,
+            6144
+          ]
+        },
+        "shortconv.conv.weight": {
+          "off": 7086080,
+          "bytes": 24576,
+          "type": 0,
+          "dims": [
+            3,
+            2048
+          ]
+        },
+        "shortconv.out_proj.weight": {
+          "off": 7110656,
+          "bytes": 2359296,
+          "type": 12,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        "ffn_norm.weight": {
+          "off": 9469952,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "ffn_gate.weight": {
+          "off": 9478144,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_up.weight": {
+          "off": 18915328,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_down.weight": {
+          "off": 28352512,
+          "bytes": 13762560,
+          "type": 14,
+          "dims": [
+            8192,
+            2048
+          ]
+        }
+      },
+      "total_bytes": 42115072
+    },
+    "trunk-5": {
+      "layer": 5,
+      "kind": "attn",
+      "has_output_norm": false,
+      "tensors": {
+        "attn_norm.weight": {
+          "off": 0,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "attn_q.weight": {
+          "off": 8192,
+          "bytes": 2359296,
+          "type": 12,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        "attn_k.weight": {
+          "off": 2367488,
+          "bytes": 589824,
+          "type": 12,
+          "dims": [
+            2048,
+            512
+          ]
+        },
+        "attn_v.weight": {
+          "off": 2957312,
+          "bytes": 589824,
+          "type": 12,
+          "dims": [
+            2048,
+            512
+          ]
+        },
+        "attn_q_norm.weight": {
+          "off": 3547136,
+          "bytes": 256,
+          "type": 0,
+          "dims": [
+            64
+          ]
+        },
+        "attn_k_norm.weight": {
+          "off": 3547392,
+          "bytes": 256,
+          "type": 0,
+          "dims": [
+            64
+          ]
+        },
+        "attn_output.weight": {
+          "off": 3547648,
+          "bytes": 2359296,
+          "type": 12,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        "ffn_norm.weight": {
+          "off": 5906944,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "ffn_gate.weight": {
+          "off": 5915136,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_up.weight": {
+          "off": 15352320,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_down.weight": {
+          "off": 24789504,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            8192,
+            2048
+          ]
+        }
+      },
+      "total_bytes": 34226688
+    },
+    "trunk-6": {
+      "layer": 6,
+      "kind": "shortconv",
+      "has_output_norm": false,
+      "tensors": {
+        "attn_norm.weight": {
+          "off": 0,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "shortconv.in_proj.weight": {
+          "off": 8192,
+          "bytes": 7077888,
+          "type": 12,
+          "dims": [
+            2048,
+            6144
+          ]
+        },
+        "shortconv.conv.weight": {
+          "off": 7086080,
+          "bytes": 24576,
+          "type": 0,
+          "dims": [
+            3,
+            2048
+          ]
+        },
+        "shortconv.out_proj.weight": {
+          "off": 7110656,
+          "bytes": 2359296,
+          "type": 12,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        "ffn_norm.weight": {
+          "off": 9469952,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "ffn_gate.weight": {
+          "off": 9478144,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_up.weight": {
+          "off": 18915328,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_down.weight": {
+          "off": 28352512,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            8192,
+            2048
+          ]
+        }
+      },
+      "total_bytes": 37789696
+    },
+    "trunk-7": {
+      "layer": 7,
+      "kind": "shortconv",
+      "has_output_norm": false,
+      "tensors": {
+        "attn_norm.weight": {
+          "off": 0,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "shortconv.in_proj.weight": {
+          "off": 8192,
+          "bytes": 7077888,
+          "type": 12,
+          "dims": [
+            2048,
+            6144
+          ]
+        },
+        "shortconv.conv.weight": {
+          "off": 7086080,
+          "bytes": 24576,
+          "type": 0,
+          "dims": [
+            3,
+            2048
+          ]
+        },
+        "shortconv.out_proj.weight": {
+          "off": 7110656,
+          "bytes": 2359296,
+          "type": 12,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        "ffn_norm.weight": {
+          "off": 9469952,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "ffn_gate.weight": {
+          "off": 9478144,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_up.weight": {
+          "off": 18915328,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_down.weight": {
+          "off": 28352512,
+          "bytes": 13762560,
+          "type": 14,
+          "dims": [
+            8192,
+            2048
+          ]
+        }
+      },
+      "total_bytes": 42115072
+    },
+    "trunk-8": {
+      "layer": 8,
+      "kind": "attn",
+      "has_output_norm": false,
+      "tensors": {
+        "attn_norm.weight": {
+          "off": 0,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "attn_q.weight": {
+          "off": 8192,
+          "bytes": 2359296,
+          "type": 12,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        "attn_k.weight": {
+          "off": 2367488,
+          "bytes": 589824,
+          "type": 12,
+          "dims": [
+            2048,
+            512
+          ]
+        },
+        "attn_v.weight": {
+          "off": 2957312,
+          "bytes": 860160,
+          "type": 14,
+          "dims": [
+            2048,
+            512
+          ]
+        },
+        "attn_q_norm.weight": {
+          "off": 3817472,
+          "bytes": 256,
+          "type": 0,
+          "dims": [
+            64
+          ]
+        },
+        "attn_k_norm.weight": {
+          "off": 3817728,
+          "bytes": 256,
+          "type": 0,
+          "dims": [
+            64
+          ]
+        },
+        "attn_output.weight": {
+          "off": 3817984,
+          "bytes": 2359296,
+          "type": 12,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        "ffn_norm.weight": {
+          "off": 6177280,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "ffn_gate.weight": {
+          "off": 6185472,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_up.weight": {
+          "off": 15622656,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_down.weight": {
+          "off": 25059840,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            8192,
+            2048
+          ]
+        }
+      },
+      "total_bytes": 34497024
+    },
+    "trunk-9": {
+      "layer": 9,
+      "kind": "shortconv",
+      "has_output_norm": false,
+      "tensors": {
+        "attn_norm.weight": {
+          "off": 0,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "shortconv.in_proj.weight": {
+          "off": 8192,
+          "bytes": 7077888,
+          "type": 12,
+          "dims": [
+            2048,
+            6144
+          ]
+        },
+        "shortconv.conv.weight": {
+          "off": 7086080,
+          "bytes": 24576,
+          "type": 0,
+          "dims": [
+            3,
+            2048
+          ]
+        },
+        "shortconv.out_proj.weight": {
+          "off": 7110656,
+          "bytes": 2359296,
+          "type": 12,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        "ffn_norm.weight": {
+          "off": 9469952,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "ffn_gate.weight": {
+          "off": 9478144,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_up.weight": {
+          "off": 18915328,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_down.weight": {
+          "off": 28352512,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            8192,
+            2048
+          ]
+        }
+      },
+      "total_bytes": 37789696
+    },
+    "trunk-10": {
+      "layer": 10,
+      "kind": "attn",
+      "has_output_norm": false,
+      "tensors": {
+        "attn_norm.weight": {
+          "off": 0,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "attn_q.weight": {
+          "off": 8192,
+          "bytes": 2359296,
+          "type": 12,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        "attn_k.weight": {
+          "off": 2367488,
+          "bytes": 589824,
+          "type": 12,
+          "dims": [
+            2048,
+            512
+          ]
+        },
+        "attn_v.weight": {
+          "off": 2957312,
+          "bytes": 589824,
+          "type": 12,
+          "dims": [
+            2048,
+            512
+          ]
+        },
+        "attn_q_norm.weight": {
+          "off": 3547136,
+          "bytes": 256,
+          "type": 0,
+          "dims": [
+            64
+          ]
+        },
+        "attn_k_norm.weight": {
+          "off": 3547392,
+          "bytes": 256,
+          "type": 0,
+          "dims": [
+            64
+          ]
+        },
+        "attn_output.weight": {
+          "off": 3547648,
+          "bytes": 2359296,
+          "type": 12,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        "ffn_norm.weight": {
+          "off": 5906944,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "ffn_gate.weight": {
+          "off": 5915136,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_up.weight": {
+          "off": 15352320,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_down.weight": {
+          "off": 24789504,
+          "bytes": 13762560,
+          "type": 14,
+          "dims": [
+            8192,
+            2048
+          ]
+        }
+      },
+      "total_bytes": 38552064
+    },
+    "trunk-11": {
+      "layer": 11,
+      "kind": "shortconv",
+      "has_output_norm": false,
+      "tensors": {
+        "attn_norm.weight": {
+          "off": 0,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "shortconv.in_proj.weight": {
+          "off": 8192,
+          "bytes": 7077888,
+          "type": 12,
+          "dims": [
+            2048,
+            6144
+          ]
+        },
+        "shortconv.conv.weight": {
+          "off": 7086080,
+          "bytes": 24576,
+          "type": 0,
+          "dims": [
+            3,
+            2048
+          ]
+        },
+        "shortconv.out_proj.weight": {
+          "off": 7110656,
+          "bytes": 2359296,
+          "type": 12,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        "ffn_norm.weight": {
+          "off": 9469952,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "ffn_gate.weight": {
+          "off": 9478144,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_up.weight": {
+          "off": 18915328,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_down.weight": {
+          "off": 28352512,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            8192,
+            2048
+          ]
+        }
+      },
+      "total_bytes": 37789696
+    },
+    "trunk-12": {
+      "layer": 12,
+      "kind": "attn",
+      "has_output_norm": false,
+      "tensors": {
+        "attn_norm.weight": {
+          "off": 0,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "attn_q.weight": {
+          "off": 8192,
+          "bytes": 2359296,
+          "type": 12,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        "attn_k.weight": {
+          "off": 2367488,
+          "bytes": 589824,
+          "type": 12,
+          "dims": [
+            2048,
+            512
+          ]
+        },
+        "attn_v.weight": {
+          "off": 2957312,
+          "bytes": 589824,
+          "type": 12,
+          "dims": [
+            2048,
+            512
+          ]
+        },
+        "attn_q_norm.weight": {
+          "off": 3547136,
+          "bytes": 256,
+          "type": 0,
+          "dims": [
+            64
+          ]
+        },
+        "attn_k_norm.weight": {
+          "off": 3547392,
+          "bytes": 256,
+          "type": 0,
+          "dims": [
+            64
+          ]
+        },
+        "attn_output.weight": {
+          "off": 3547648,
+          "bytes": 2359296,
+          "type": 12,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        "ffn_norm.weight": {
+          "off": 5906944,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "ffn_gate.weight": {
+          "off": 5915136,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_up.weight": {
+          "off": 15352320,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_down.weight": {
+          "off": 24789504,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            8192,
+            2048
+          ]
+        }
+      },
+      "total_bytes": 34226688
+    },
+    "trunk-13": {
+      "layer": 13,
+      "kind": "shortconv",
+      "has_output_norm": false,
+      "tensors": {
+        "attn_norm.weight": {
+          "off": 0,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "shortconv.in_proj.weight": {
+          "off": 8192,
+          "bytes": 7077888,
+          "type": 12,
+          "dims": [
+            2048,
+            6144
+          ]
+        },
+        "shortconv.conv.weight": {
+          "off": 7086080,
+          "bytes": 24576,
+          "type": 0,
+          "dims": [
+            3,
+            2048
+          ]
+        },
+        "shortconv.out_proj.weight": {
+          "off": 7110656,
+          "bytes": 2359296,
+          "type": 12,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        "ffn_norm.weight": {
+          "off": 9469952,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "ffn_gate.weight": {
+          "off": 9478144,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_up.weight": {
+          "off": 18915328,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_down.weight": {
+          "off": 28352512,
+          "bytes": 13762560,
+          "type": 14,
+          "dims": [
+            8192,
+            2048
+          ]
+        }
+      },
+      "total_bytes": 42115072
+    },
+    "trunk-14": {
+      "layer": 14,
+      "kind": "attn",
+      "has_output_norm": false,
+      "tensors": {
+        "attn_norm.weight": {
+          "off": 0,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "attn_q.weight": {
+          "off": 8192,
+          "bytes": 2359296,
+          "type": 12,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        "attn_k.weight": {
+          "off": 2367488,
+          "bytes": 589824,
+          "type": 12,
+          "dims": [
+            2048,
+            512
+          ]
+        },
+        "attn_v.weight": {
+          "off": 2957312,
+          "bytes": 860160,
+          "type": 14,
+          "dims": [
+            2048,
+            512
+          ]
+        },
+        "attn_q_norm.weight": {
+          "off": 3817472,
+          "bytes": 256,
+          "type": 0,
+          "dims": [
+            64
+          ]
+        },
+        "attn_k_norm.weight": {
+          "off": 3817728,
+          "bytes": 256,
+          "type": 0,
+          "dims": [
+            64
+          ]
+        },
+        "attn_output.weight": {
+          "off": 3817984,
+          "bytes": 2359296,
+          "type": 12,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        "ffn_norm.weight": {
+          "off": 6177280,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "ffn_gate.weight": {
+          "off": 6185472,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_up.weight": {
+          "off": 15622656,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_down.weight": {
+          "off": 25059840,
+          "bytes": 13762560,
+          "type": 14,
+          "dims": [
+            8192,
+            2048
+          ]
+        }
+      },
+      "total_bytes": 38822400
+    },
+    "trunk-15": {
+      "layer": 15,
+      "kind": "shortconv",
+      "has_output_norm": true,
+      "tensors": {
+        "attn_norm.weight": {
+          "off": 0,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "shortconv.in_proj.weight": {
+          "off": 8192,
+          "bytes": 7077888,
+          "type": 12,
+          "dims": [
+            2048,
+            6144
+          ]
+        },
+        "shortconv.conv.weight": {
+          "off": 7086080,
+          "bytes": 24576,
+          "type": 0,
+          "dims": [
+            3,
+            2048
+          ]
+        },
+        "shortconv.out_proj.weight": {
+          "off": 7110656,
+          "bytes": 2359296,
+          "type": 12,
+          "dims": [
+            2048,
+            2048
+          ]
+        },
+        "ffn_norm.weight": {
+          "off": 9469952,
+          "bytes": 8192,
+          "type": 0,
+          "dims": [
+            2048
+          ]
+        },
+        "ffn_gate.weight": {
+          "off": 9478144,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_up.weight": {
+          "off": 18915328,
+          "bytes": 9437184,
+          "type": 12,
+          "dims": [
+            2048,
+            8192
+          ]
+        },
+        "ffn_down.weight": {
+          "off": 28352512,
+          "bytes": 13762560,
+          "type": 14,
+          "dims": [
+            8192,
+            2048
+          ]
+        }
+      },
+      "output_norm": {
+        "off": 42115072,
+        "bytes": 8192,
+        "type": 0,
+        "dims": [
+          2048
+        ]
+      },
+      "total_bytes": 42123264
+    }
+  },
+  "heads": {
+    "head-0": {
+      "shard_index": 0,
+      "row_start": 0,
+      "row_end": 32768,
+      "rows": 32768,
+      "cols": 2048,
+      "type": 14,
+      "row_bytes": 1680,
+      "total_bytes": 55050240
+    },
+    "head-1": {
+      "shard_index": 1,
+      "row_start": 32768,
+      "row_end": 65536,
+      "rows": 32768,
+      "cols": 2048,
+      "type": 14,
+      "row_bytes": 1680,
+      "total_bytes": 55050240
+    }
+  }
+}

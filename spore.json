@@ -1,0 +1,12 @@
+{
+  "name": "soma-lobe-lab",
+  "owner": "acoyfellow",
+  "visibility": "public",
+  "runtime": "cloudflare-worker",
+  "description": "Soma x Spore #1: Frozen 19-DO LFM2-1.2B spine + 33 KiB hot-swappable R2 .lobe cartridges + 1.367 us/tok mid-stream Logit-Surprise / JEPA critic.",
+  "homepage": "https://soma-lobe-lab.customer0.dev",
+  "repository": "https://github.com/acoyfellow/soma-lobe-lab",
+  "cloneUrl": "https://spore.customer0.dev/acoyfellow/soma-lobe-lab.git",
+  "entrypoint": "src/worker.mjs",
+  "tags": ["soma", "spore", "durable-objects", "wasm-simd", "lfm2", "lobe-cartridge", "jepa-critic"]
+}
